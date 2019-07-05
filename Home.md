@@ -3,7 +3,7 @@
 [Installation](#Installation)  
 [Usage]()  
 [Examples]()   
-[Technical Documentation]()  
+[Technical Documentation](https://github.com/manishkkatoch/scala-cypher-dsl/wiki/Technical-Documentation)  
 
 ***
 
