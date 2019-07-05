@@ -1,8 +1,8 @@
 # Menu
 [Introduction][intro]     
 [Installation][install]  
-[Usage][usage]
-[Examples][examples] 
+[Usage][usage]  
+[Examples][examples]  
 [Technical Documentation][techdocs]
 
 [examples]:https://github.com/manishkkatoch/scala-cypher-dsl/wiki/examples
