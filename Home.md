@@ -1,15 +1,4 @@
 # Scala Cypher DSL Wiki
-[Introduction](#Introduction)     
-[Installation](#Installation)  
-[Usage]()  
-[Examples]()   
-[Technical Documentation](https://github.com/manishkkatoch/scala-cypher-dsl/wiki/Technical-Documentation)  
-
-***
-
-
-
-## Introduction
 
 With Neo4J and Scala, the ORMs satisfy only a small subset of querying needs and majority of the fairly complex cypher query tend to be in the form of strings.Cypher strings (like SQL strings) have inherent issues like no type safety, minimal syntax checking, difficulty in composing etc.
 
