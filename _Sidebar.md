@@ -1,6 +1,6 @@
 # Menu
 * [Introduction][intro]
-* * [Installation][install]  
+  * [Installation][install]  
 * [Usage]()  
 * [Examples]()   
 * [Technical Documentation][techdocs]
