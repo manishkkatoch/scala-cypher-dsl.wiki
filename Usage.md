@@ -99,5 +99,5 @@ result.queryMap
 ```
 
 [caching-blog]:https://manishkatoch.me/posts/scala-instantiable-implicit-parameters/
-[examples]:https://github.com/manishkkatoch/scala-cypher-dsl/wiki/Examples
+[example]:https://github.com/manishkkatoch/scala-cypher-dsl/wiki/Examples
 [install]:https://github.com/manishkkatoch/scala-cypher-dsl/wiki/#Installation
