@@ -287,7 +287,7 @@ cypher
   .toQuery()
 /*
 MATCH (a0:Person {name: {a0_name}})
-SET a0 = {a0.age = {a0_age},a0.nationality = {a0_nationality}}
+SET a0 = {age = {a0_age},nationality = {a0_nationality}}
 */
 ```
 ## Operators
